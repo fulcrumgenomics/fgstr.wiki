@@ -1,3 +1,6 @@
+* Reference Unit Length : for a tri-nucleotide repeat, this is three.
+* Reference Number of Units : for a tri-nucleotide repeat, this would be the number of times the three-base motif is repeated.
+
 | NAME | CODIS 13 | CODIS 20 | ESS 12 | GRCh37 | GRCh38 | Reference Number of Units | Reference Unit Length | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | D1S1656 | N | Y | Y | 1:230905362-230905429 | 1:230769616-230769683 | 17 | 4 | Parsons et al. 2016 |
@@ -17,7 +20,7 @@
 | vWA | Y | Y | Y | 12:6093143-6093210 | 12:5983977-5984044 | 17 | 4 | Parsons et al. 2016 |
 | D12S391 | N | Y | Y | 12:12449954-12450029 | 12:12297020-12297095 | 19 | 4 | Parsons et al. 2016 |
 | D13S317 | Y | Y | N | 13:82722160-82722203 | 13:82148025-82148068 | 11 | 4 | Parsons et al. 2016 |
-| PentaE | N | N | N | 15:97374245-97374269 | 15:96831015-96831039 | 5 | 6 | Parsons et al. 2016 |
+| PentaE | N | N | N | 15:97374245-97374269 | 15:96831015-96831039 | 5 | 5 | Parsons et al. 2016 |
 | D16S539 | Y | Y | N | 16:86386308-86386351 | 16:86352702-86352745 | 11 | 4 | Parsons et al. 2016 |
 | D18S51 | Y | Y | Y | 18:60948900-60948971 | 18:63281667-63281738 | 18 | 4 | Parsons et al. 2016 |
 | D19S433 | N | Y | N | 19:30417142-30417205 | 19:29926235-29926298 | 14 | 4 | Parsons et al. 2016 |
